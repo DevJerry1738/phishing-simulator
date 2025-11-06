@@ -1,0 +1,34 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar width adjustment */
+.main-content {
+  flex-grow: 1;
+  padding: 2rem;
+  background-color: #f8fafc;
+  margin-left: 250px; /* Same as sidebar width */
+  min-height: 100vh;
+  overflow-x: auto;
+}
+
+.user-info {
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+  color: #cbd5e1;
+}
+
+
+
+
+@media (max-width: 768px) {
+ .layout {
+    flex-direction: column;
+  }
+
+  .main-content {
+    margin-left: 0; /* remove left margin on mobile */
+    padding-top: 70px; /* offset for mobile header */
+  }
+}

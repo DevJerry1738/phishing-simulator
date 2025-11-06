@@ -1,0 +1,69 @@
+.phishing-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f9fafb;
+  padding: 20px;
+}
+
+.phishing-box {
+  background: white;
+  max-width: 600px;
+  width: 100%;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.phishing-box h2 {
+  color: #dc2626;
+  margin-bottom: 15px;
+}
+
+.phishing-box p {
+  color: #374151;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.training-btn {
+  padding: 12px 20px;
+  font-size: 16px;
+  background-color: #1f2937;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.training-btn:hover {
+  background-color: #111827;
+}
+
+.training-section {
+  text-align: left;
+}
+
+.training-section h3 {
+  color: #1f2937;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.video-wrapper {
+  position: relative;
+  padding-bottom: 56.25%; /* 16:9 aspect ratio */
+  height: 0;
+  margin-bottom: 20px;
+}
+
+.video-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
